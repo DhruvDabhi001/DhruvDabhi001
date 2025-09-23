@@ -1,41 +1,35 @@
-<!-- Profile Header -->
-<h1 align="center">Hi there, I'm Dhruv 👋</h1>
-<h3 align="center">Passionate Developer | Open-Source Contributor | Tech Enthusiast</h3>
-
-<!-- Typing Effect -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Full+Stack+Developer;Open+Source+Lover;Always+Learning+New+Tech;Building+Awesome+Projects">
-</p>
+# Hi there, I'm Dhruv 👋
+### Passionate Developer | Open-Source Contributor | Tech Enthusiast
 
 ---
 
-### 🌟 About Me
-- 🚀 I’m currently working on **Web Development Projects**
-- 🌱 I’m learning **React, Node.js, and Cloud Technologies**
-- 👨‍💻 All of my projects are available at: [**My GitHub Repos**](https://github.com/YourUsername?tab=repositories)
-- 📫 Reach me at **your-email@example.com**
+### 🌱 About Me
+- 🚀 Building **Web Development Projects**
+- 🌱 Learning **React, Node.js & Cloud Technologies**
+- 👨‍💻 Explore my projects: [GitHub Repos](https://github.com/YourUsername?tab=repositories)
+- 📫 Contact: your-email@example.com
 
 ---
 
 ### 🛠 Tech Stack
 <p align="center">
-  <img src="https://img.shields.io/badge/Code-Python-blue?style=for-the-badge&logo=python" />
-  <img src="https://img.shields.io/badge/Code-JavaScript-yellow?style=for-the-badge&logo=javascript" />
-  <img src="https://img.shields.io/badge/Framework-React-blue?style=for-the-badge&logo=react" />
-  <img src="https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge&logo=node.js" />
-  <img src="https://img.shields.io/badge/Tools-Git-orange?style=for-the-badge&logo=git" />
-  <img src="https://img.shields.io/badge/Cloud-AWS-232F3E?style=for-the-badge&logo=amazonaws" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
 </p>
 
 ---
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YourUsername&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YourUsername&show_icons=true&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YourUsername&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YourUsername&theme=tokyonight" />
 </p>
 
 <p align="center">
@@ -46,14 +40,12 @@
 
 ### 🌐 Connect with Me
 <p align="center">
-  <a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
-  <a href="https://twitter.com/yourhandle"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white"></a>
+  <a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://twitter.com/yourhandle"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"></a>
   <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 ---
 
-### 🧑‍💻 Fun Fact
+### 💡 Fun Fact
 > "Code is like humor. When you have to explain it, it’s bad."
-
----
