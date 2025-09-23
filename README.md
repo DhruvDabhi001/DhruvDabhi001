@@ -28,10 +28,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DhruvDabhi001&theme=tokyonight" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhruvDabhi001&layout=compact&theme=tokyonight" />
 </p>
 
